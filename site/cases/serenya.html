@@ -28,8 +28,13 @@
         <article class="case-article">
           <header class="case-hero">
             <p class="case-kicker" data-i18n="serenya.kicker">Engenharia de Software · Arquitetura de Soluções · Integração de Sistemas</p>
-            <h1>SERENYA — Restaurant Management &amp; Operations Platform</h1>
+            <h1>Serenya</h1>
             <p class="case-intro" data-i18n="serenya.intro">Plataforma full-stack que conecta o atendimento, a produção e o caixa do restaurante em um fluxo operacional com persistência transacional.</p>
+            <div class="case-meta">
+              <span class="badge badge--type" data-i18n="serenya.indexBadge">Plataforma de gestão</span>
+              <span class="badge badge--type" data-i18n="serenya.nativeBadge">Instalação nativa Windows</span>
+              <span class="badge badge--type" data-i18n="serenya.demoBadge">Demonstração operacional</span>
+            </div>
             <div class="stack-list">
               <span class="stack-item">React</span>
               <span class="stack-item">TypeScript</span>
@@ -41,12 +46,12 @@
           </header>
 
           <section class="case-section">
-            <h2 data-i18n="serenya.section1Title">Visão geral</h2>
+            <h2 data-i18n="serenya.section1Title">Contexto e Desafio</h2>
             <p data-i18n="serenya.section1Body">O Serenya centraliza a gestão do restaurante e acompanha a comanda da mesa ao fechamento. A gerência configura a operação e acompanha os indicadores, enquanto salão, cozinha e caixa usam interfaces próprias sobre os mesmos registros.</p>
           </section>
 
           <section class="case-section">
-            <h2 data-i18n="serenya.section2Title">Arquitetura de soluções</h2>
+            <h2 data-i18n="serenya.section2Title">Arquitetura de Operação</h2>
             <p data-i18n="serenya.section2Body">O frontend modular em React e TypeScript consome APIs Node.js. O backend aplica regras de negócio e autorização por perfil e usa transações PostgreSQL para preservar a consistência dos registros de pagamento e fechamento.</p>
             <div class="flow-grid" role="list">
               <div class="flow-step" role="listitem" data-i18n="serenya.flow1">Identidade e perfil</div>
@@ -59,34 +64,62 @@
           </section>
 
           <section class="case-section">
-            <h2 data-i18n="serenya.section3Title">Operação integrada</h2>
-            <p data-i18n="serenya.section3Body">A gerência organiza catálogo, equipe e praças. O garçom abre mesas, registra e envia comandas às praças de produção. A cozinha atualiza o preparo, e o caixa divide contas, registra pagamentos e fecha períodos. Indicadores e relatórios apoiam a conferência, e a conciliação registra divergências entre valores esperados e conferidos.</p>
+            <h2 data-i18n="serenya.section3Title">Capacidades Operacionais</h2>
+            <ul class="case-list">
+              <li data-i18n="serenya.section3Item1">A gerência organiza catálogo, equipe e praças.</li>
+              <li data-i18n="serenya.section3Item2">O garçom abre mesas, registra e envia comandas às praças de produção.</li>
+              <li data-i18n="serenya.section3Item3">A cozinha atualiza o preparo, e o caixa divide contas, registra pagamentos e fecha períodos.</li>
+              <li data-i18n="serenya.section3Item4">Indicadores e relatórios apoiam a conferência, e a conciliação registra divergências entre valores esperados e conferidos.</li>
+            </ul>
           </section>
 
           <section class="case-section">
-            <h2 data-i18n="serenya.section4Title">Integrações e capacidades complementares</h2>
-            <p data-i18n="serenya.section4Body">O backend integra emissão fiscal NFC-e e sincronização de pedidos iFood. Os registros históricos documentam emissão em ambiente de homologação fiscal e comunicação com uma loja de teste iFood. No Vellora, os ciclos fiscal e iFood passaram em ensaios isolados com fornecedores simulados. O Print Engine encaminha comandas e comprovantes, inclusive em ESC/POS. O cardápio digital pode ser publicado via HTTPS e acessado por QR Code.</p>
+            <h2 data-i18n="serenya.section4Title">Integrações e Recursos Complementares</h2>
+            <ul class="case-list">
+              <li data-i18n="serenya.section4Item1">O backend integra emissão fiscal NFC-e e sincronização de pedidos iFood.</li>
+              <li data-i18n="serenya.section4Item2">Os registros históricos documentam emissão em ambiente de homologação fiscal e comunicação com uma loja de teste iFood.</li>
+              <li data-i18n="serenya.section4Item3">No Vellora, os ciclos fiscal e iFood passaram em ensaios isolados com fornecedores simulados.</li>
+              <li data-i18n="serenya.section4Item4">O Print Engine encaminha comandas e comprovantes, inclusive em ESC/POS.</li>
+              <li data-i18n="serenya.section4Item5">O cardápio digital pode ser publicado via HTTPS e acessado por QR Code.</li>
+            </ul>
           </section>
 
           <section class="case-section">
-            <h2 data-i18n="serenya.section5Title">Distribuição e infraestrutura</h2>
-            <p data-i18n="serenya.section5Body">A instalação nativa Windows executa a aplicação como serviço persistente. A operação central em Linux coordena a entrega gerenciada. O Control Center administra versões, liberações e licenciamento modular por estabelecimento, com dados e configuração separados por implantação. Backups e procedimentos de restauração apoiam a recuperação.</p>
+            <h2 data-i18n="serenya.section5Title">Distribuição e Infraestrutura</h2>
+            <ul class="case-list">
+              <li data-i18n="serenya.section5Item1">A instalação nativa Windows executa a aplicação como serviço persistente.</li>
+              <li data-i18n="serenya.section5Item2">A operação central em Linux coordena a entrega gerenciada.</li>
+              <li data-i18n="serenya.section5Item3">O Control Center administra versões, liberações e licenciamento modular por estabelecimento, com dados e configuração separados por implantação.</li>
+              <li data-i18n="serenya.section5Item4">Backups e procedimentos de restauração apoiam a recuperação.</li>
+            </ul>
           </section>
 
           <section class="case-section">
-            <h2 data-i18n="serenya.section6Title">Segurança e governança</h2>
-            <p data-i18n="serenya.section6Body">A aplicação autentica identidades individuais e aplica permissões no backend por perfil. Configurações privadas ficam no ambiente de execução. A comunicação HTTPS protege o tráfego nos canais publicados, e a verificação de assinaturas e hashes protege a integridade dos pacotes de distribuição.</p>
+            <h2 data-i18n="serenya.section6Title">Governança e Segurança</h2>
+            <ul class="case-list">
+              <li data-i18n="serenya.section6Item1">A aplicação autentica identidades individuais e aplica permissões no backend por perfil.</li>
+              <li data-i18n="serenya.section6Item2">Configurações privadas ficam no ambiente de execução.</li>
+              <li data-i18n="serenya.section6Item3">A comunicação HTTPS protege o tráfego nos canais publicados, e a verificação de assinaturas e hashes protege a integridade dos pacotes de distribuição.</li>
+            </ul>
           </section>
 
           <section class="case-section">
-            <h2 data-i18n="serenya.section7Title">Engenharia de qualidade</h2>
-            <p data-i18n="serenya.section7Body">A engenharia inclui testes unitários, testes de integração com PostgreSQL e testes ponta a ponta com Playwright, além de migrações de esquema, validação de contratos de API e empacotamento de releases assinadas. O aceite operacional registrou execução persistente em Windows, impressão em fila virtual e restauração de backup em PostgreSQL separado.</p>
+            <h2 data-i18n="serenya.section7Title">Evidências de Engenharia</h2>
+            <ul class="case-list">
+              <li data-i18n="serenya.section7Item1">A engenharia inclui testes unitários, testes de integração com PostgreSQL e testes ponta a ponta com Playwright, além de migrações de esquema, validação de contratos de API e empacotamento de releases assinadas.</li>
+              <li data-i18n="serenya.section7Item2">O aceite operacional registrou execução persistente em Windows, impressão em fila virtual e restauração de backup em PostgreSQL separado.</li>
+            </ul>
           </section>
 
           <section class="case-section">
-            <h2 data-i18n="serenya.section8Title">Vellora — experiência operacional</h2>
+            <h2 data-i18n="serenya.section8Title">Vellora — Demonstração Operacional</h2>
             <p data-i18n="serenya.section8Body">O Vellora é um restaurante fictício mantido como demonstração permanente. O cenário inclui 48 produtos em oito categorias, 12 colaboradores, 24 mesas e quatro praças de produção. O histórico de 30 dias reúne 908 pagamentos fictícios e R$ 157.949,57 em movimentações simuladas.</p>
             <p data-i18n="serenya.limits">O aceite aprovou 26 de 30 controles. Quatro permaneceram bloqueados: simulação fiscal e iFood no ambiente persistente, validação do isolamento do tráfego de saída e acesso em outros dispositivos físicos. A impressão foi validada em fila virtual, e os ensaios externos históricos se restringem a ambientes de teste.</p>
+          </section>
+
+          <section class="case-section">
+            <h2 data-i18n="serenya.resultTitle">Resultado Técnico</h2>
+            <p data-i18n="serenya.result">O case evidencia engenharia full-stack, integração de sistemas, persistência transacional, distribuição gerenciada e validação operacional em ambiente demonstrativo.</p>
           </section>
 
           <div class="case-source">
