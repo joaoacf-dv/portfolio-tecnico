@@ -16,6 +16,8 @@ Os cases abaixo organizam os principais projetos e estudos aplicados do portfól
 | 10 | [CIOP Manager AD — Gestão de Identidades](./15-ciop-manager-ad.md) | Engenharia Windows e Governança | Qt 6, C++17, PowerShell, Active Directory, WiX MSI |
 | 11 | [SERENYA — Restaurant Management & Operations Platform](./16-serenya.md) | Engenharia de Software · Arquitetura de Soluções · Integração de Sistemas | React, TypeScript, Node.js, PostgreSQL, PowerShell |
 
+| 12 | [CIOP Terminal — Corporate Support Operations](./17-ciop-terminal.md) | Aplicação Windows e Automação Operacional | Python, Electron, PowerShell, GitHub Actions, MSI |
+
 ## Estudos técnicos complementares
 
 - [Laboratório WSL2, Ubuntu e Docker](./02-wsl-ubuntu-docker-lab.md)
