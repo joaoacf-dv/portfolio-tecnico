@@ -938,7 +938,7 @@ function applyKeyedTranslations(language) {
   const directDictionary = language === "en-US" ? ptToEn : enToPt;
 
   function keyedValue(key) {
-    return languageDictionary?.[key] || directDictionary[key] || (language === "pt-BR" ? key : null);
+    return languageDictionary?.[key] || directDictionary[key] || (language === "pt-BR" && !key.includes(".") ? key : null);
   }
 
   document.querySelectorAll("[data-i18n]").forEach((element) => {

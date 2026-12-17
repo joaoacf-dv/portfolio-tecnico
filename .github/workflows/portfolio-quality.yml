@@ -8,6 +8,7 @@ on:
       - 'README.md'
       - '.github/workflows/portfolio-quality.yml'
       - 'tools/check-public-ciop-case.mjs'
+      - 'tools/check-terminal-translations.mjs'
   push:
     branches: [main]
     paths:
@@ -16,6 +17,7 @@ on:
       - 'README.md'
       - '.github/workflows/portfolio-quality.yml'
       - 'tools/check-public-ciop-case.mjs'
+      - 'tools/check-terminal-translations.mjs'
 
 permissions:
   contents: read
@@ -32,3 +34,5 @@ jobs:
         run: node --check site/script.js
       - name: Check public case, links and translations
         run: node tools/check-public-ciop-case.mjs
+      - name: Check CIOP Terminal translations
+        run: node tools/check-terminal-translations.mjs
