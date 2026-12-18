@@ -6,9 +6,9 @@ const start = script.indexOf("const translations =");
 const dictionaries = script.slice(start, script.indexOf("\n};", start) + 3);
 const startFn = script.indexOf("function applyKeyedTranslations(language) {");
 const fn = script.slice(startFn, script.indexOf("\nfunction applyLanguage(", startFn));
-const files = ["site/index.html", "site/cases/index.html", "site/cases/ciop-terminal.html"];
-for (const file of files) assert.match(readFileSync(file, "utf8"), /script\.js\?v=20261217-ciop-terminal/);
-const keys = [...new Set(files.flatMap(file => [...readFileSync(file,"utf8").matchAll(/data-i18n="(terminal\.[^"]+)"/g)].map(m=>m[1])))];
+const files = ["site/index.html", "site/cases/index.html", "site/cases/ciop-terminal.html", "site/cases/ciop-monitoramento.html"];
+for (const file of files) assert.match(readFileSync(file, "utf8"), /script\.js\?v=20261218-ciop-monitoramento/);
+const keys = [...new Set(files.flatMap(file => [...readFileSync(file,"utf8").matchAll(/data-i18n="((?:terminal|monitor)\.[^"]+)"/g)].map(m=>m[1])))];
 for (const language of ["pt-BR", "en-US"]) {
  const elements = keys.map(key => ({dataset:{i18n:key}, textContent:"texto original"}));
  elements.push({dataset:{i18n:"terminal.missing"}, textContent:"texto original"});
@@ -20,4 +20,4 @@ for (const language of ["pt-BR", "en-US"]) {
  }
  assert.equal(elements.at(-1).textContent, "texto original");
 }
-console.log("CIOP Terminal translations rendered in PT/EN; fallback preserved.");
+console.log("CIOP Terminal and monitoring translations rendered in PT/EN; fallback preserved.");
