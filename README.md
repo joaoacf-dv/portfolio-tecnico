@@ -29,6 +29,7 @@ Este portfólio reúne projetos, estudos aplicados e arquiteturas técnicas cons
 | 10 | [CIOP Manager AD — Gestão de Identidades](cases/15-ciop-manager-ad.md) | Engenharia Windows e Governança | Qt 6, C++17, PowerShell, Active Directory, WiX MSI | Engenharia de Sistemas e Governança |
 | 11 | [SERENYA — Restaurant Management & Operations Platform](cases/16-serenya.md) | Gestão e Operação de Restaurantes | React, TypeScript, Node.js, PostgreSQL, PowerShell | Engenharia de Software · Arquitetura de Soluções · Integração de Sistemas |
 | 12 | [CIOP Terminal — Corporate Support Operations](cases/17-ciop-terminal.md) | Suporte e automação operacional | Python, Electron, PowerShell, GitHub Actions, MSI | Aplicação Windows e automação operacional |
+| 13 | [CIOP — Monitoramento Operacional](cases/18-ciop-monitoramento.md) | Observabilidade e monitoramento | Grafana, Zabbix, HTML Graphics, SVG, JavaScript, Python | Visualização de dados e automação operacional |
 
 ## Versão Web
 
