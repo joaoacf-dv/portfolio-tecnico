@@ -27,6 +27,4 @@ Node.js 24 · JavaScript · SQLite · Leaflet · OpenStreetMap · Nominatim · P
 
 ## Entrega
 
-APK de depuração gerado pelo workflow para homologação Android. O pacote de publicação da Play Store não foi lançado.
-
-[Repositório do produto](https://github.com/joaoacf-dv/vibinparti)
+APK Android de depuração gerado para homologação.
