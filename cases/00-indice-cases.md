@@ -17,6 +17,8 @@ Os cases abaixo organizam os principais projetos e estudos aplicados do portfól
 | 11 | [SERENYA — Restaurant Management & Operations Platform](./16-serenya.md) | Engenharia de Software · Arquitetura de Soluções · Integração de Sistemas | React, TypeScript, Node.js, PostgreSQL, PowerShell |
 
 | 12 | [CIOP Terminal — Corporate Support Operations](./17-ciop-terminal.md) | Aplicação Windows e Automação Operacional | Python, Electron, PowerShell, GitHub Actions, MSI |
+| 13 | [CIOP — Monitoramento Operacional](./18-ciop-monitoramento.md) | Observabilidade e Monitoramento | Grafana, Zabbix, HTML Graphics, SVG, JavaScript, Python |
+| 14 | [VibinParti — Plataforma de Eventos e Participação Social](./19-vibinparti.md) | Engenharia de Software e Produto Digital | Node.js, JavaScript, SQLite, Leaflet, Playwright, GitHub Actions, Android WebView |
 
 ## Estudos técnicos complementares
 
