@@ -8,8 +8,6 @@ Produto Digital · Engenharia de Software · Web e Android
 
 VibinParti é uma plataforma social para descobrir eventos, criar convites e coordenar a participação de convidados. O produto organiza o percurso do anfitrião e do participante, desde a descoberta ou publicação de um encontro até o RSVP e o check-in.
 
-A interface e a direção visual são criação original do autor do produto. Google Stitch foi utilizado como ferramenta de prototipação e construção das telas.
-
 ## Fluxo do produto
 
 `Descoberta → criação do evento → configuração de acesso → convite → RSVP → gestão de presença`
