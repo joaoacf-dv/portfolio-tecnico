@@ -30,7 +30,7 @@ Este portfólio reúne projetos, estudos aplicados e arquiteturas técnicas cons
 | 11 | [SERENYA — Restaurant Management & Operations Platform](cases/16-serenya.md) | Gestão e Operação de Restaurantes | React, TypeScript, Node.js, PostgreSQL, PowerShell | Engenharia de Software · Arquitetura de Soluções · Integração de Sistemas |
 | 12 | [CIOP Terminal — Corporate Support Operations](cases/17-ciop-terminal.md) | Suporte e automação operacional | Python, Electron, PowerShell, GitHub Actions, MSI | Aplicação Windows e automação operacional |
 | 13 | [CIOP — Monitoramento Operacional](cases/18-ciop-monitoramento.md) | Observabilidade e monitoramento | Grafana, Zabbix, HTML Graphics, SVG, JavaScript, Python | Visualização de dados e automação operacional |
-| 14 | [VibinParti — Plataforma de Eventos e Participação Social](cases/19-vibinparti.md) | Produto Digital e Engenharia de Software | Web, Android, geolocalização, convites, RSVP e gestão de presença | Plataforma social de eventos |
+| 14 | [VibinParti — Plataforma de Eventos e Participação Social](cases/19-vibinparti.md) | Engenharia de Software · Produto Digital | Node.js 24, JavaScript, SQLite, Leaflet, OpenStreetMap, Playwright, Android | Plataforma Web e Android |
 
 ## Versão Web
 
