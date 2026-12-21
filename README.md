@@ -11,6 +11,7 @@ Este portfólio reúne projetos, estudos aplicados e arquiteturas técnicas cons
 - Observabilidade e Monitoramento
 - Integração de Sistemas e APIs
 - Desenvolvimento de Sistemas e Extensões
+- Produto Digital e Participação Social
 - Automação de Dados e Relatórios
 
 ## Cases Técnicos
