@@ -4,6 +4,7 @@ const DEFAULT_THEME = "dark";
 
 const translations = {
   "pt-BR": {
+    "vibin.title": "VibinParti — Eventos e Participação Social",
     "vibin.pageTitle": "VibinParti — Plataforma de Eventos e Participação Social | Portfólio Técnico",
     "vibin.description": "Plataforma web e Android de convites, eventos e participação social, com descoberta geográfica, RSVP e gestão de presença.",
     "vibin.kicker": "Engenharia de Software · Produto Digital · Web e Android",
@@ -265,6 +266,7 @@ const translations = {
     "language.switchToPortuguese": "Alternar idioma para português"
   },
   "en-US": {
+    "vibin.title": "VibinParti — Events and Social Participation",
     "vibin.pageTitle": "VibinParti — Events and Social Participation Platform | Technical Portfolio",
     "vibin.description": "A web and Android platform for invitations, events and social participation, with geographic discovery, RSVP and attendance management.",
     "vibin.kicker": "Software Engineering · Digital Product · Web and Android",
